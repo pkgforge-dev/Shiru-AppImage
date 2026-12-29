@@ -33,7 +33,7 @@ rm -f ./*.tar.xz /tmp/temp.deb
 
 mkdir -p ./AppDir/bin
 cp -rv ./opt/Shiru/*                                   ./AppDir/bin
-cp -v ./usr/share/applications/shiru.desktop           ./AppDir
+cp -v ./usr/share/applications/com.github.rockinchaos.shiru.desktop ./AppDir
 cp -v ./usr/share/icons/hicolor/512x512/apps/shiru.png ./AppDir 
 cp -v ./usr/share/icons/hicolor/512x512/apps/shiru.png ./AppDir/.DirIcon
 
